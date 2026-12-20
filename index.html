@@ -1,34 +1,127 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Angel Flores Alcantara — computer science student building thoughtful software with Java, Spring Boot, Python, and TypeScript. Explore Gigloo, AutoPulse, and GitDigest.">
-  <meta name="theme-color" content="#101211">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angel Flores Alcantara | Software Developer</title>
+  <meta name="description" content="Software developer in Connecticut seeking a summer 2027 internship. Explore my Android app, vehicle telemetry simulator and Java release tooling.">
   <link rel="canonical" href="https://afa000.github.io/">
-  <title>Angel Flores Alcantara — Software Developer</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css">
+  <meta property="og:title" content="Angel Flores Alcantara | Software Developer">
+  <meta property="og:description" content="Incoming IBM Software Developer Co-op. Explore Gigloo, AutoPulse and GitDigest, with demos and source code.">
+  <meta property="og:url" content="https://afa000.github.io/">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to content</a>
-<header class="header"><a class="wordmark" href="#" aria-label="Angel Flores Alcantara home">afa<span>✳</span></a><nav aria-label="Main navigation"><a href="#work">Work <span>03</span></a><a href="#about">About</a><a href="#contact">Contact <span>↗</span></a></nav><a class="resume-link" href="Angel_Flores_Alcantara_Resume.pdf" target="_blank" rel="noopener">Résumé <span>↓</span></a></header>
-<main id="main">
-<section class="hero wrap" aria-labelledby="hero-title">
- <div class="hero-top"><span class="eyebrow"><i class="status-dot"></i> SEEKING SUMMER 2027 INTERNSHIPS</span><span class="mono location">WOLCOTT, CT · USA</span></div>
- <h1 id="hero-title">Thoughtful code.<br><span class="muted">Real-world</span> <em>impact.</em></h1>
- <div class="hero-bottom"><div><p class="intro">I’m Angel Flores Alcantara, a computer science student building backend systems and developer tools. I’ll join IBM as a Software Developer Co-op in spring 2027.</p><div class="hero-actions"><a class="button primary" href="#work">Explore my work <span>↘</span></a><a class="text-link" href="https://github.com/afa000" target="_blank" rel="noopener">GitHub ↗</a></div></div>
- <div class="system" aria-label="Animated illustration of a software system"><div class="system-label mono">BUILDING WITH INTENTION</div><div class="system-grid"><span class="node node-input">IDEA</span><span class="wire wire-a"></span><span class="node node-core">&lt;/&gt;</span><span class="wire wire-b"></span><span class="node node-output">IMPACT</span><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span></div><div class="system-footer mono"><span><i class="status-dot"></i> ALWAYS ITERATING</span><span>01 → ∞</span></div></div></div>
- <div class="hero-foot mono"><span>JAVA / SPRING BOOT / TYPESCRIPT / PYTHON</span><a href="#work">SCROLL TO EXPLORE ↓</a></div>
-</section>
-<section class="work wrap" id="work" aria-labelledby="work-title"><div class="section-head reveal"><div><span class="eyebrow">SELECTED WORK / 2026</span><h2 id="work-title">Three projects.<br>Different challenges.</h2></div><p>From a tool inspired by my own delivery work to resilient telemetry and better release workflows.</p></div>
-<article class="project reveal" id="flexbuddy"><div class="project-info"><div class="project-meta mono"><span>01 / FULL-STACK APPLICATION</span><span class="project-state">DEPLOYED</span></div><h3>Gigloo<span>↗</span></h3><p class="project-deck">Which gigs pay best after expenses?</p><p>I built Gigloo to compare what I earn across gig apps after mileage and expenses. Drivers can log shifts offline or import an Amazon Flex screenshot and review the details before saving.</p><div class="tags"><span>Java 21</span><span>Spring Boot</span><span>PostgreSQL</span><span>OCR</span><span>Kotlin</span><span>Android</span></div><div class="project-actions"><a class="button small" href="https://gigloo.net/" target="_blank" rel="noopener">Live app ↗</a><a class="text-link" href="https://play.google.com/store/apps/details?id=com.angel.flexbuddy" target="_blank" rel="noopener">Google Play (open testing)</a></div><details><summary>Under the hood <span>+</span></summary><div class="details-body"><ul><li>Confidence-aware OCR review catches extraction mistakes before saving.</li><li>Owner-scoped data, OAuth 2.0, optional two-step sign-in, and account recovery.</li><li>Offline entry with an outbox and idempotency keys for retry-safe syncing.</li><li>The Android app reads English and Spanish Amazon Flex screenshots on the device.</li></ul></div></details></div>
-<div class="project-art flex-art" aria-label="Gigloo feature illustration"><div class="art-top mono"><span>GIGLOO / THE WORKFLOW</span><span>↗</span></div><div class="receipt"><div class="receipt-head"><span>SHIFT SCREENSHOT</span><span>▧</span></div><div class="receipt-line"></div><div class="receipt-line short"></div><div class="scan-line"></div><div class="receipt-line"></div><div class="receipt-line medium"></div><div class="receipt-check">✓ Ready for review</div></div><div class="flow-arrow">↓</div><div class="workflow-card"><span class="mini-icon">⌁</span><div><b>From screenshot to insight.</b><span>Import → Review → Track earnings</span></div></div><div class="art-bottom mono"><span>OCR + HUMAN REVIEW</span><span>OFFLINE-READY ↗</span></div></div></article>
-<article class="project reveal" id="autopulse"><div class="project-info"><div class="project-meta mono"><span>02 / DATA & DISTRIBUTED SYSTEMS</span><span class="project-state">IN DEVELOPMENT</span></div><h3>AutoPulse<span>↗</span></h3><p class="project-deck">What happens when the server goes down?</p><p>AutoPulse streams simulated vehicle readings to a React dashboard. If the Spring Boot API goes offline, the Python agent queues readings in SQLite and retries without creating duplicates.</p><div class="tags"><span>Python</span><span>Java 21</span><span>React</span><span>TypeScript</span><span>PostgreSQL</span></div><div class="project-actions"><a class="button small" href="https://github.com/afa000/AutoPulse" target="_blank" rel="noopener">View source ↗</a><button class="demo-launch text-link" data-demo="autopulse" type="button">Watch demo ▷</button></div><details><summary>Under the hood <span>+</span></summary><div class="details-body"><ul><li>Idempotent ingestion tolerates duplicate delivery, delayed observations, and backend restarts.</li><li>Server-Sent Events with reconnect handling and separate connection and freshness indicators.</li><li>OpenAPI fixtures checked across Python and Java; 31 architecture decision records.</li><li>176 Python, 463 Java, and 104 frontend tests, plus full-stack Playwright and accessibility checks.</li></ul></div></details></div>
-<div class="project-art auto-art" aria-label="AutoPulse telemetry architecture illustration"><div class="art-top mono"><span>AUTOPULSE / SIGNAL PATH</span><span>↗</span></div><div class="wave"><svg viewBox="0 0 500 140" role="img" aria-label="Illustrative telemetry waveform"><defs><linearGradient id="waveFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#a6bfff" stop-opacity=".2"/><stop offset="1" stop-color="#a6bfff" stop-opacity="0"/></linearGradient></defs><path class="wave-area" d="M0 110 L35 110 55 90 80 100 105 45 130 80 155 68 180 96 205 55 225 60 250 20 278 65 300 50 322 84 350 55 380 60 400 30 425 55 450 40 478 60 500 36 V140 H0Z"/><path class="wave-stroke" d="M0 110 L35 110 55 90 80 100 105 45 130 80 155 68 180 96 205 55 225 60 250 20 278 65 300 50 322 84 350 55 380 60 400 30 425 55 450 40 478 60 500 36"/></svg></div><div class="pipeline mono"><div><b>01</b>PYTHON AGENT</div><span>→</span><div><b>02</b>SPRING API</div><span>→</span><div><b>03</b>REACT UI</div></div><div class="signal-note"><span class="signal-light"></span> Every reading has a story. Preserve it.</div><div class="art-bottom mono"><span>INGEST → STORE → STREAM</span><span>RESTART-RESILIENT ↗</span></div></div></article>
-<article class="project reveal" id="gitdigest"><div class="project-info"><div class="project-meta mono"><span>03 / DEVELOPER TOOLING</span><span class="project-state">RELEASED</span></div><h3>GitDigest<span>↗</span></h3><p class="project-deck">From Git history to release notes.</p><p>A Java command-line tool for repository analytics and changelogs. Explore local Git history offline, enrich it with pull requests, or add optional AI-written release notes.</p><div class="tags"><span>Java 25</span><span>JGit</span><span>picocli</span><span>GitHub API</span><span>Claude API</span></div><div class="project-actions"><a class="button small" href="https://github.com/afa000/gitdigest" target="_blank" rel="noopener">View source ↗</a><a class="text-link" href="https://github.com/afa000/gitdigest/releases" target="_blank" rel="noopener">Releases ↗</a><button class="demo-launch text-link" data-demo="gitdigest" type="button">Watch demo ▷</button></div><details><summary>Under the hood <span>+</span></summary><div class="details-body"><ul><li>Author and date filters, conventional-commit grouping, and table, JSON, or Markdown output.</li><li>Virtual threads with bounded concurrency cut enrichment from 8.5 to 2.4 seconds in a local 40-commit benchmark.</li><li>Local Git output remains available when GitHub is unavailable or rate-limited.</li><li>Five versioned releases and 181 tests, including verification of the shipped JAR.</li></ul></div></details></div>
-<div class="project-art git-art" aria-label="GitDigest illustrative terminal"><div class="art-top mono"><span>GITDIGEST / DEVELOPER TOOLING</span><span>↗</span></div><div class="terminal"><div class="terminal-bar"><span>● ● ●</span><span>gitdigest</span><span>⌘</span></div><div class="terminal-body mono"><p><span class="terminal-prompt">~</span> repository → release</p><p class="terminal-muted">// A better view of your Git history</p><div class="terminal-row"><span>01</span><b>Analyze local activity</b><i>✓</i></div><div class="terminal-row"><span>02</span><b>Group meaningful changes</b><i>✓</i></div><div class="terminal-row"><span>03</span><b>Generate release notes</b><i>✓</i></div><p class="terminal-done">Ready for the next release.<span class="cursor">▌</span></p></div></div><div class="art-bottom mono"><span>LOCAL-FIRST. SCRIPT-FRIENDLY.</span><span>v1.2.0 ↗</span></div></div></article>
-</section>
-<section class="about wrap" id="about" aria-labelledby="about-title"><div class="about-top reveal"><span class="eyebrow">A LITTLE CONTEXT</span><span class="mono">CURIOUS BY DEFAULT.</span></div><div class="about-grid"><div class="reveal"><h2 id="about-title">I like solving<br>the <em>real problem.</em></h2><p class="about-lead">After a delivery shift, I wanted to know what I’d earned per hour once I counted the miles. That question led me to build Gigloo, originally called FlexBuddy.</p><p>I’m pursuing a B.S. in Computer Science at Western Governors University, expected May 2028. My work spans backend systems, full-stack applications, and developer tools, with a focus on reliable data, thoughtful APIs, and automated testing.</p><a class="text-link" href="Angel_Flores_Alcantara_Resume.pdf" target="_blank" rel="noopener">Get the full résumé ↓</a></div><div class="toolbox reveal"><div class="skill-group"><span class="mono">01 / LANGUAGES</span><p>Java · Kotlin · Python · TypeScript<br>JavaScript · SQL · HTML & CSS</p></div><div class="skill-group"><span class="mono">02 / BUILDING BLOCKS</span><p>Spring Boot · React · PostgreSQL<br>REST APIs · OpenAPI · Docker</p></div><div class="skill-group"><span class="mono">03 / ENGINEERING PRACTICE</span><p>JUnit · Testcontainers · Playwright<br>GitHub Actions · CI/CD · Accessibility</p></div><div class="education"><span class="mono">EDUCATION</span><b>Western Governors University</b><span>B.S. Computer Science · Expected May 2028</span></div></div></div></section>
-<section class="contact wrap reveal" id="contact" aria-labelledby="contact-title"><div class="contact-status eyebrow"><i class="status-dot"></i> LET’S BUILD SOMETHING USEFUL</div><h2 id="contact-title">Have a place<br>for a <em>curious mind?</em></h2><div class="contact-bottom"><p>I’m looking for a summer 2027 software engineering internship focused on backend systems, full-stack applications, or developer tools.</p><a class="button primary" href="mailto:angelhommyflores@gmail.com">Let’s talk <span>↗</span></a></div><div class="contact-email"><a href="mailto:angelhommyflores@gmail.com">angelhommyflores@gmail.com</a><button id="copy-email" type="button" aria-label="Copy email address">Copy email <span>⧉</span></button><span class="sr-only" id="copy-status" aria-live="polite"></span></div></section>
-</main><dialog id="demo-dialog" aria-labelledby="demo-title"><div class="demo-header"><h2 id="demo-title">Project demo</h2><button id="close-demo" type="button" aria-label="Close demo">✕</button></div><p id="demo-caption"></p><img id="demo-image" alt="" width="960" height="675"><button id="play-demo" class="button small" type="button">Play recording ▷</button></dialog><footer class="footer wrap"><span>© <span id="year">2026</span> Angel Flores Alcantara</span><div><a href="https://github.com/afa000" target="_blank" rel="noopener">GitHub ↗</a><a href="https://www.linkedin.com/in/angel-flores-alcantara-065637420/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="#">Back to top ↑</a></div></footer>
-</body></html>
+<header class="wrap">
+  <a class="brand" href="#top" aria-label="Angel Flores Alcantara home"><img src="favicon.svg" width="42" height="42" alt=""> <span>Software developer</span></a>
+  <nav aria-label="Main">
+    <a href="#work">Projects</a>
+    <a href="#about">Background</a>
+    <a href="#contact">Contact</a>
+    <a class="button" href="Angel_Flores_Alcantara_Resume.pdf">Résumé <small>PDF</small></a>
+  </nav>
+</header>
+<main class="wrap" id="main">
+  <div class="intro">
+    <div>
+      <p class="available">Seeking a summer 2027 software engineering internship</p>
+      <h1>Angel Flores Alcantara</h1>
+      <p class="lead">I build Java backends and developer tools. My work as a delivery driver led me to build Gigloo, an Android app that helps drivers compare earnings after expenses.</p>
+      <div class="links">
+        <a href="mailto:angelhommyflores@gmail.com">Email me</a>
+        <a href="https://github.com/afa000">GitHub</a>
+        <a href="https://www.linkedin.com/in/angel-flores-alcantara-065637420/">LinkedIn</a>
+      </div>
+    </div>
+    <aside aria-label="At a glance">
+      <div><strong>IBM · Incoming co-op</strong>Software Developer, Spring 2027</div>
+      <div><strong>B.S. in Computer Science</strong>Western Governors University<br>Expected May 2028</div>
+      <div><strong>Wolcott, Connecticut</strong></div>
+    </aside>
+  </div>
+  <section id="work" aria-labelledby="work-title">
+    <h2 id="work-title">Selected projects</h2>
+    <article id="flexbuddy" class="feature">
+      <div>
+        <h3>Gigloo</h3>
+        <p class="stack">Kotlin, Jetpack Compose, Java, Spring Boot, PostgreSQL</p>
+        <p>After a shift, I wanted to know how much I’d earned per hour once I counted the miles. I built Gigloo to track shifts, mileage and expenses across gig apps.</p>
+        <p>Drivers can import an Amazon Flex screenshot in English or Spanish. The app reads it on the device and lets them correct the pay and hours before saving. Offline edits sync when service returns.</p>
+        <div class="links">
+          <a class="button" href="https://gigloo.net/">Visit Gigloo</a>
+          <a href="https://play.google.com/store/apps/details?id=com.angel.flexbuddy">Google Play (open testing)</a>
+        </div>
+      </div>
+      <div class="screens">
+        <svg viewBox="0 0 600 480" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><pattern id="blocks" width="96" height="72" patternUnits="userSpaceOnUse" patternTransform="rotate(-26)">
+            <path d="M0 0H96V72H0Z M48 0V72 M0 36H48" fill="none" stroke="#fff" stroke-width="3"/>
+          </pattern></defs>
+          <rect width="600" height="480" fill="url(#blocks)"/>
+          <path d="M-20 316L86 264Q98 258 104 270L155 374Q161 386 173 380L408 265Q420 259 414 247L381 180Q375 168 387 162L630 43" fill="none" stroke="#4785cc" stroke-width="5"/>
+          <g fill="#fff" stroke="#2159a3" stroke-width="5"><circle cx="100" cy="266" r="8"/><circle cx="538" cy="88" r="8"/></g>
+        </svg>
+        <img src="gigloo-home.png" width="1080" height="1920" alt="Gigloo’s weekly dashboard showing sample pay, hours and estimated net earnings">
+        <img src="gigloo-reports.png" width="1080" height="1920" alt="Gigloo report comparing base pay and tips by app using sample data">
+      </div>
+    </article>
+    <div class="pair">
+      <article id="autopulse">
+        <button type="button" class="preview" data-demo="autopulse" aria-label="Watch AutoPulse demo">
+          <img src="autopulse-poster.webp" alt="AutoPulse dashboard with simulated vehicle readings" width="960" height="675">
+          <span>Watch demo</span>
+        </button>
+        <h3>AutoPulse</h3>
+        <p class="stack">Python, SQLite, Spring Boot, PostgreSQL, React, TypeScript</p>
+        <p>I built a simulated vehicle telemetry system that keeps collecting readings during API outages. The Python agent queues data in SQLite and retries delivery when the server comes back.</p>
+        <p>I tested what happens when the server saves a batch but the response never arrives. Retrying the same batch returns the original receipt without counting the readings twice.</p>
+        <div class="links"><a href="https://github.com/afa000/AutoPulse">AutoPulse on GitHub</a></div>
+      </article>
+      <article id="gitdigest">
+        <button type="button" class="preview" data-demo="gitdigest" aria-label="Watch GitDigest demo">
+          <img src="gitdigest-poster.webp" alt="GitDigest terminal output grouped into features, bug fixes and other changes" width="1035" height="702">
+          <span>Watch demo</span>
+        </button>
+        <h3>GitDigest</h3>
+        <p class="stack">Java 25, JGit, picocli, GitHub REST API, Claude API</p>
+        <p>I built a command-line tool that turns Git history into changelogs. It works offline and can add GitHub pull request details or generate release notes with Claude.</p>
+        <p>I cut lookup time from <strong>8.5 to 2.4 seconds</strong> in a local benchmark of 40 commits with 200 ms of simulated latency. Java virtual threads let me run eight requests at a time.</p>
+        <div class="links"><a href="https://github.com/afa000/gitdigest">GitDigest on GitHub</a><a href="https://github.com/afa000/gitdigest/releases">Releases</a></div>
+      </article>
+    </div>
+  </section>
+  <section id="about" class="background">
+    <h2>Background</h2>
+    <div>
+      <h3>Experience</h3>
+      <p><strong>IBM</strong><br>Software Developer Co-op (Incoming)<br>Spring 2027</p>
+      <p><strong>Amazon Flex</strong><br>Independent delivery partner<br>March 2025 to present</p>
+    </div>
+    <div>
+      <h3>Education &amp; certifications</h3>
+      <p><strong>Western Governors University</strong><br>B.S. in Computer Science<br>Expected May 2028</p>
+      <p>LPI Linux Essentials<br>ITIL Foundation</p>
+    </div>
+  </section>
+</main>
+<footer id="contact">
+  <div class="wrap">
+    <div><h2>Get in touch</h2><a class="email" href="mailto:angelhommyflores@gmail.com">angelhommyflores@gmail.com</a></div>
+    <div class="links">
+      <button id="copy-email" type="button" aria-live="polite">Copy email</button>
+      <a href="Angel_Flores_Alcantara_Resume.pdf">Résumé (PDF)</a>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+<dialog id="demo-dialog" aria-labelledby="demo-title">
+  <div class="bar"><h2 id="demo-title">Project demo</h2><button id="close-demo" type="button" aria-label="Close demo">×</button></div>
+  <img id="demo-image" alt="">
+  <div class="bar"><p id="demo-caption"></p><button id="play-demo" type="button" class="button">Play</button></div>
+</dialog>
+</body>
+</html>
